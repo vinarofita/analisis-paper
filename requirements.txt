@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+matplotlib
+networkx
+nltk
+pymupdf
+scikit-learn
